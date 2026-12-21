@@ -1,0 +1,141 @@
+[student-2] S01 -> SE423-QUIZ : DEADLINE_PASSED
+[student-5] S03 -> SE423-FINAL : ACCEPTED
+[student-5] S05 -> SE423-FINAL : DUPLICATE
+[student-5] S06 -> SE423-FINAL : ACCEPTED
+[student-5] S08 -> SE423-FINAL : ACCEPTED
+[student-5] S09 -> SE423-FINAL : ACCEPTED
+[student-5] S10 -> SE423-FINAL : ACCEPTED
+[student-7] S04 -> SE423-FINAL : ACCEPTED
+[student-7] S11 -> SE423-FINAL : ACCEPTED
+[student-7] S12 -> SE423-FINAL : ACCEPTED
+[student-7] S13 -> SE423-FINAL : ACCEPTED
+[student-7] S14 -> SE423-FINAL : ACCEPTED
+[student-7] S15 -> SE423-FINAL : ACCEPTED
+[student-7] S15 -> SE423-FINAL : DUPLICATE
+[student-7] S16 -> SE423-FINAL : ACCEPTED
+[student-6] S03 -> SE423-QUIZ : DEADLINE_PASSED
+[student-6] S17 -> SE423-FINAL : ACCEPTED
+[student-4] S02 -> SE423-QUIZ : DEADLINE_PASSED
+[student-4] S19 -> SE423-FINAL : ACCEPTED
+[student-1] S01 -> SE423-FINAL : ACCEPTED
+[student-8] S05 -> SE423-FINAL : ACCEPTED
+[student-8] S21 -> SE423-FINAL : ACCEPTED
+[student-2] S07 -> SE423-FINAL : ACCEPTED
+[student-3] S02 -> SE423-FINAL : ACCEPTED
+[student-5] S10 -> SE423-FINAL : DUPLICATE
+[student-7] S18 -> SE423-FINAL : ACCEPTED
+[student-7] S25 -> SE423-FINAL : ACCEPTED
+[student-7] S25 -> SE423-FINAL : DUPLICATE
+[student-7] S26 -> SE423-FINAL : ACCEPTED
+[student-7] S27 -> SE423-FINAL : ACCEPTED
+[student-7] S28 -> SE423-FINAL : ACCEPTED
+[student-7] S29 -> SE423-FINAL : ACCEPTED
+[student-4] S20 -> SE423-FINAL : ACCEPTED
+[student-6] S20 -> SE423-FINAL : DUPLICATE
+[student-1] S22 -> SE423-FINAL : ACCEPTED
+[student-8] S23 -> SE423-FINAL : ACCEPTED
+[student-2] S24 -> SE423-FINAL : ACCEPTED
+[student-7] S30 -> SE423-FINAL : ACCEPTED
+[student-7] S30 -> SE423-FINAL : DUPLICATE
+[student-7] UNKNOWN-01 -> SE423-FINAL : UNKNOWN_STUDENT
+processor-2 picked submission SE423-FINAL:S01
+processor-1 picked submission SE423-FINAL:S04
+processor-3 picked submission SE423-FINAL:S05
+processor-3 picked submission SE423-FINAL:S03
+processor-3 picked submission SE423-FINAL:S06
+processor-3 picked submission SE423-FINAL:S07
+processor-3 picked submission SE423-FINAL:S08
+processor-2 picked submission SE423-FINAL:S10
+processor-2 picked submission SE423-FINAL:S02
+processor-2 picked submission SE423-FINAL:S11
+processor-2 picked submission SE423-FINAL:S12
+processor-2 picked submission SE423-FINAL:S13
+processor-2 picked submission SE423-FINAL:S14
+processor-1 picked submission SE423-FINAL:S15
+processor-2 picked submission SE423-FINAL:S16
+processor-2 picked submission SE423-FINAL:S18
+processor-1 picked submission SE423-FINAL:S17
+processor-1 picked submission SE423-FINAL:S20
+processor-2 picked submission SE423-FINAL:S19
+processor-3 picked submission SE423-FINAL:S09
+processor-1 picked submission SE423-FINAL:S21
+processor-1 picked submission SE423-FINAL:S23
+processor-1 picked submission SE423-FINAL:S24
+processor-1 picked submission SE423-FINAL:S26
+processor-3 picked submission SE423-FINAL:S22
+processor-3 picked submission SE423-FINAL:S28
+processor-3 picked submission SE423-FINAL:S29
+processor-3 picked submission SE423-FINAL:S30
+processor-2 picked submission SE423-FINAL:S25
+processor-1 picked submission SE423-FINAL:S27
+Result ready: S05 | SE423-FINAL | 2/10 | 20.00% | F
+Result ready: S03 | SE423-FINAL | 10/10 | 100.00% | A
+Result ready: S07 | SE423-FINAL | 7/10 | 70.00% | B
+Result ready: S08 | SE423-FINAL | 2/10 | 20.00% | F
+Result ready: S01 | SE423-FINAL | 7/10 | 70.00% | B
+Result ready: S06 | SE423-FINAL | 10/10 | 100.00% | A
+Result ready: S10 | SE423-FINAL | 7/10 | 70.00% | B
+Result ready: S02 | SE423-FINAL | 2/10 | 20.00% | F
+Result ready: S11 | SE423-FINAL | 2/10 | 20.00% | F
+Result ready: S12 | SE423-FINAL | 10/10 | 100.00% | A
+Result ready: S13 | SE423-FINAL | 7/10 | 70.00% | B
+Result ready: S04 | SE423-FINAL | 7/10 | 70.00% | B
+Result ready: S14 | SE423-FINAL | 2/10 | 20.00% | F
+Result ready: S15 | SE423-FINAL | 10/10 | 100.00% | A
+Result ready: S16 | SE423-FINAL | 7/10 | 70.00% | B
+Result ready: S17 | SE423-FINAL | 2/10 | 20.00% | F
+Result ready: S21 | SE423-FINAL | 10/10 | 100.00% | A
+Result ready: S09 | SE423-FINAL | 10/10 | 100.00% | A
+Result ready: S18 | SE423-FINAL | 10/10 | 100.00% | A
+Result ready: S20 | SE423-FINAL | 2/10 | 20.00% | F
+Result ready: S24 | SE423-FINAL | 10/10 | 100.00% | A
+Result ready: S23 | SE423-FINAL | 2/10 | 20.00% | F
+Result ready: S19 | SE423-FINAL | 7/10 | 70.00% | B
+Result ready: S28 | SE423-FINAL | 7/10 | 70.00% | B
+Result ready: S30 | SE423-FINAL | 10/10 | 100.00% | A
+Result ready: S29 | SE423-FINAL | 2/10 | 20.00% | F
+Result ready: S25 | SE423-FINAL | 7/10 | 70.00% | B
+Result ready: S26 | SE423-FINAL | 2/10 | 20.00% | F
+Result ready: S27 | SE423-FINAL | 10/10 | 100.00% | A
+Result ready: S22 | SE423-FINAL | 7/10 | 70.00% | B
+
+===== SUBMISSION SUMMARY =====
+ACCEPTED          30
+DUPLICATE         6
+DEADLINE_PASSED   3
+UNKNOWN_STUDENT   1
+
+===== RESULTS =====
+S01 | SE423-FINAL | 7/10 | 70.00% | B
+S02 | SE423-FINAL | 2/10 | 20.00% | F
+S03 | SE423-FINAL | 10/10 | 100.00% | A
+S04 | SE423-FINAL | 7/10 | 70.00% | B
+S05 | SE423-FINAL | 2/10 | 20.00% | F
+S06 | SE423-FINAL | 10/10 | 100.00% | A
+S07 | SE423-FINAL | 7/10 | 70.00% | B
+S08 | SE423-FINAL | 2/10 | 20.00% | F
+S09 | SE423-FINAL | 10/10 | 100.00% | A
+S10 | SE423-FINAL | 7/10 | 70.00% | B
+S11 | SE423-FINAL | 2/10 | 20.00% | F
+S12 | SE423-FINAL | 10/10 | 100.00% | A
+S13 | SE423-FINAL | 7/10 | 70.00% | B
+S14 | SE423-FINAL | 2/10 | 20.00% | F
+S15 | SE423-FINAL | 10/10 | 100.00% | A
+S16 | SE423-FINAL | 7/10 | 70.00% | B
+S17 | SE423-FINAL | 2/10 | 20.00% | F
+S18 | SE423-FINAL | 10/10 | 100.00% | A
+S19 | SE423-FINAL | 7/10 | 70.00% | B
+S20 | SE423-FINAL | 2/10 | 20.00% | F
+S21 | SE423-FINAL | 10/10 | 100.00% | A
+S22 | SE423-FINAL | 7/10 | 70.00% | B
+S23 | SE423-FINAL | 2/10 | 20.00% | F
+S24 | SE423-FINAL | 10/10 | 100.00% | A
+S25 | SE423-FINAL | 7/10 | 70.00% | B
+S26 | SE423-FINAL | 2/10 | 20.00% | F
+S27 | SE423-FINAL | 10/10 | 100.00% | A
+S28 | SE423-FINAL | 7/10 | 70.00% | B
+S29 | SE423-FINAL | 2/10 | 20.00% | F
+S30 | SE423-FINAL | 10/10 | 100.00% | A
+
+Results generated : 30
+Failed evaluations: 0
