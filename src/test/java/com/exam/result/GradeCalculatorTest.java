@@ -4,6 +4,7 @@ import org.junit.jupiter.api.BeforeEach;
 import org.junit.jupiter.api.Test;
 
 import static org.junit.jupiter.api.Assertions.assertEquals;
+import static org.junit.jupiter.api.Assertions.assertThrows;
 
 class GradeCalculatorTest {
 
@@ -62,5 +63,15 @@ class GradeCalculatorTest {
     @Test
     void shouldAwardGradeAForFullMarks() {
         assertEquals(Grade.A, calculator.gradeFor(100));
+    }
+
+    @Test
+    void shouldRejectNegativePercentage() {
+        assertThrows(IllegalArgumentException.class, () -> calculator.gradeFor(-0.01));
+    }
+
+    @Test
+    void shouldRejectPercentageAboveHundred() {
+        assertThrows(IllegalArgumentException.class, () -> calculator.gradeFor(100.01));
     }
 }
